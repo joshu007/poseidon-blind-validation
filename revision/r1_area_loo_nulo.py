@@ -59,6 +59,7 @@ for modo in ['orig','loo']:
             res[(modo,p)].update(red=np.array([red(vP,pP),red(vS,pS),red(vD,pD),red(vV,pV)]),cov=np.array([covP,covS]),sd=np.array([np.mean(np.sqrt(vP[c])),np.mean(np.sqrt(pP[c]))]))
             print(f'   reduccion de varianza: lnZp {red(vP,pP):.2f} lnZs {red(vS,pS):.2f} lnrho {red(vD,pD):.2f} lnVpVs {red(vV,pV):.2f} | cobertura 2sigma Zp {covP:.2f} Zs {covS:.2f}')
             # LFM desplazado (P2, Kronos) y horizonte oraculo (P1, Boreas)
+            # NOTA: np.roll envuelve la ventana; el resultado publicado usa r1c_lfm_shift_corregido.py
             if p in ('Poseidon-2','Kronos-1'):
                 fila=[]
                 for s in [-24,-12,-6,-3,0,3,6,12,24]:
