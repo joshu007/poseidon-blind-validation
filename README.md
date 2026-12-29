@@ -1,6 +1,6 @@
 # Calibrated blind validation of prestack inversion — Poseidon 3D
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25762433.svg)](https://doi.org/10.5281/zenodo.25762433)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25765545.svg)](https://doi.org/10.5281/zenodo.25765545)
 
 Code for the paper:
 
