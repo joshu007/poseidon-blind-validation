@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Calibrated blind validation of prestack inversion: Poseidon 3D"
+authors:
+  - family-names: Teruya
+    given-names: Jorge A.
+    affiliation: "Instituto de Energia e Ambiente, Universidade de São Paulo (IEE-USP)"
+    orcid: "https://orcid.org/0000-0003-3537-040X"
+license: MIT
+repository-code: "https://github.com/joshu007/poseidon-blind-validation"
+version: "1.0.0"
+date-released: "2026-12-29"

@@ -1,0 +1,8 @@
+{
+  "title": "Calibrated blind validation of prestack inversion: Poseidon 3D (code)",
+  "description": "Python code for the paper 'A Calibrated Blind-Validation Protocol for Prestack Inversion, With Application to AVO, Demonstrated on the Open Poseidon 3D Survey'. Reproduces all results from public data (Poseidon 3D angle stacks, TGS/AWS, CC BY 4.0; NOPIMS well data).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "Teruya, Jorge A.", "affiliation": "IEE-USP, Universidade de São Paulo", "orcid": "0000-0003-3537-040X"}],
+  "keywords": ["seismic inversion", "blind validation", "AVO", "Bayesian inversion", "Poseidon 3D", "open data"]
+}

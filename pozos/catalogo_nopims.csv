@@ -1,0 +1,17 @@
+prioridad,pozo,item,tipo,contenido,tamano_GB,descarga,listado_contenido
+1,Poseidon 1,P00685602,WCR-Basic,"LAS/DLIS: Sonic Scanner P&S (DTS), densidad, GR, LWD; survey de desviacion",2.56,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00685602.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00685602.txt
+1,Poseidon 1,P00685603,WCR-Interpretive,"Informe interpretativo + VSP (checkshots), topes",0.41,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00685603.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00685603.txt
+2,Poseidon 2,D00021262,Wireline,"Suite 2 (pequeno, revisar primero)",0.00,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00021262.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00021262.txt
+2,Poseidon 2,P00707041,WCR-Interpretive,"Informe interpretativo, apendices (VSP/topes)",0.96,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00707041.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00707041.txt
+2,Poseidon 2,P00688589,WCR-Basic,LAS/DLIS wireline y LWD,4.42,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00688589.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00688589.txt
+3,Boreas 1,D00014977,VSP Data,VSP / checkshots,0.01,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014977.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014977.txt
+3,Boreas 1,D00017332,WCR-Interpretive,Informe interpretativo,0.68,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00017332.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00017332.txt
+3,Boreas 1,D00013671,Well Log,Wireline (LAS/DLIS) y log prints,3.09,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00013671.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00013671.txt
+4,Kronos 1,P00707278,WCR-Interpretive,Apendice 13: informe VSP,0.48,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00707278.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00707278.txt
+4,Kronos 1,P00636376,WCR-Basic,Datos basicos y perfiles wireline,7.23,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00636376.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00636376.txt
+5,Pharos 1,D00015058,Wireline,"Wireline, VSP, suites 1 y 2",4.70,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00015058.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00015058.txt
+5,Proteus 1,D00014520,Well Log,"Wireline, LWD, mudlog (incluye ST1/ST2)",8.19,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014520.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014520.txt
+5,Zephyros 1,D00014108,Well Log,"LWD y wireline (DLIS, LAS, PDF)",4.52,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014108.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014108.txt
+5,Torosa 1,D00014414,Well Log,"Wireline DLIS, LAS y SEGY",0.46,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014414.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/D00014414.txt
+5,Torosa 1,P00596292,WCR-Interpretive,Incluye estudio de propiedades de roca,1.46,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00596292.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00596292.txt
+5,Poseidon North 1,P00702036,WCR-Basic,"LWD, wireline, mudlog",3.81,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00702036.zip,https://dnxxuwuw8tglo.cloudfront.net/Wells/P00702036.txt

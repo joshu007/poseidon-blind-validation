@@ -1,0 +1,17 @@
+# data and outputs are not versioned
+*.sgy
+*.segy
+*.npy
+*.npz
+*.las
+*.LAS
+*.zip
+*.xls
+*.xlsx
+*.pdf
+*.png
+*.log
+__pycache__/
+pozos/*/logs/
+pozos/*/otros/
+!pozos/Poseidon-1/*.csv
