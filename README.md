@@ -1,5 +1,7 @@
 # Calibrated blind validation of prestack inversion — Poseidon 3D
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25762433.svg)](https://doi.org/10.5281/zenodo.25762433)
+
 Code for the paper:
 
 > J. A. Teruya, "A Calibrated Blind-Validation Protocol for Prestack Inversion, With Application to AVO, Demonstrated on the Open Poseidon 3D Survey," submitted to *IEEE Transactions on Geoscience and Remote Sensing*.
