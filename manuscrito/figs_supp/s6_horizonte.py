@@ -1,6 +1,7 @@
 # Fig. S6 a ancho de pagina, aspecto real del area (bins 18.75 x 12.5 m) y barra de color del alto del mapa
 import os, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-IA=os.path.expanduser('~/mnt/Poseidon/inversion_area')
+HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..'))
+IA=os.path.join(ROOT,'inversion_area')
 h=np.load(f'{IA}/horizonte_final.npy'); il0,xl0=2380,2170
 wells={'Poseidon-1':(3180,2337,48),'Poseidon-2':(2856,2284,5),'Kronos-1':(2410,2670,13),'Boreas-1':(2992,2203,95)}
 off={'Poseidon-1':(-118,10),'Boreas-1':(-112,2),'Poseidon-2':(-108,6),'Kronos-1':(8,-14)}

@@ -2,7 +2,8 @@
 import os, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from mpl_toolkits.axes_grid1 import make_axes_locatable
 from scipy.ndimage import median_filter, uniform_filter
-IA=os.path.expanduser('~/mnt/Poseidon/inversion_area'); OUT=os.path.expanduser('~/mnt/Poseidon/manuscrito/figs_supp')
+HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..'))
+IA=os.path.join(ROOT,'inversion_area'); OUT=HERE
 cache=f'{OUT}/s2_mapas.npz'
 tw=np.load(f'{IA}/t_inv.npy'); il0,xl0=np.load(f'{IA}/ilxl.npy')
 H=uniform_filter(median_filter(np.load(f'{IA}/horizonte_final.npy'),11),41,mode='nearest'); ni,nj=H.shape

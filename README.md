@@ -38,14 +38,14 @@ Run each script from its own folder, in this order. Scripts ending in `_en` make
 
 | Step | Folder / script | Paper |
 |---|---|---|
-| 1. Location map | `fig2_location_en.py` | Fig. 2 |
+| 1. Location map | `fig2_location_en.py` | Fig. 1 |
 | 2. Single-well tie of Poseidon-1 | `amarre_poseidon1/` | Fig. S1 |
 | 3. Blind multi-well tie | `amarre_multipozo/` | Table II, Fig. S5 |
 | 4. Well-cube inversion (load wells, angles, blind inversion, control, volumes) | `inversion/paso1`–`paso4`, `datos_pozos.py` | Fig. S7, Table S2 |
 | 5. Area inversion (convert, structure, horizons, inversion, SEG-Y output, figures) | `inversion_area/a0`–`a7` | Table III, Figs. S2, S6, S8 |
-| 6. Validation protocol: leave-one-out horizons, matched nulls, rings, maximum over variants, posterior diagnostics, Monte Carlo calibration | `revision/r0`–`r17` (Monte Carlo: `r10*`) | Tables III, S3, S5, S7; Fig. 4 |
+| 6. Validation protocol: leave-one-out horizons, matched nulls, rings, maximum over variants, posterior diagnostics, Monte Carlo calibration | `revision/r0`–`r17` (Monte Carlo: `r10*`) | Tables III, S3, S5, S7; Fig. 2 |
 | LFM-shift test (shift applied on the full trace before the window is cut; supersedes the `np.roll` loop in `r1`) | `revision/r1c_lfm_shift_corregido.py` | Results, LFM-shift paragraph |
-| 7. AVO and Gassmann substitution | `avo/avo1`–`avo5` | Table IV, Figs. 9, S3; Table S4 |
+| 7. AVO and Gassmann substitution | `avo/avo1`–`avo5` | Table IV, Figs. 3, S3; Table S4 |
 | 8. Additional tests: fault-guided surface, rock-physics priors, fluid detectability, machine learning | `extension/f1`–`f6` | Table S8 |
 | 9. Supplementary figures | `manuscrito/figs_supp/` | Figs. S2, S6 |
 
